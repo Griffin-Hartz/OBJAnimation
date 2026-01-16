@@ -1,0 +1,3 @@
+This has a lot of parts, but it will be really cool when finished! You can probably find code to do OBJ imports and use that, since that's not the most interesting component here. I think the challenges will be mainly in providing nice user interactivity tools. I'd suggest getting a basic frontend working early (e.g., ability to select an object and modify its matrices using text fields) and then adding better controls (e.g., click and drag, different mouse buttons to scale/rotate/etc.).
+
+Looking forward to seeing the final product!

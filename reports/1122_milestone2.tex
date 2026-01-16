@@ -1,0 +1,34 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\title{CSCI 480 - Milestone 2 Report}
+\author{Griffin Hartz, Tucker Moore, Rory Swift}
+
+\begin{document}
+
+    \maketitle
+ 
+    \begin{enumerate}
+        \item For this milestone, we implemented OBJ loading and rendering as well as
+            basic keyframe-based animation with linear interpolation between keyframes.
+            More work still needs to be done on the animation UI, but the functionality
+            is there. Mesh editing is still a work-in-progress because we needed to
+            prioritize catching up for this milestone. Scene graphs are still in the design
+            phase, pending implementation, and image rendering is not present.
+        \item In the \verb|data| folder is a \verb|moyai.obj| that you can load into the scene
+            and perform transformations on. Otherwise, accessing the page can be done
+            using the commands below. It will open the page in your web browser.
+        \item Like before, run \verb|npm i| and \verb|npm start| to run the app.
+            To use animation, set the parameters of position rotation and scale as you wish, 
+            assign a time, and click add frame to add as many as you wish. They will be automatically
+            sorted by time. Click play to cycle through them. You can load meshes with the
+            "load mesh" file upload, and you can pan around the scene by holding the
+            left mouse button and dragging.
+        \item The scene graph and mesh editing will have to be done in the final milestone.
+            We are considering removing video exporting from our scope.
+            Mesh editing is taking longer than expected because we need to implement bounding-volume
+            hierarchies. 
+
+    \end{enumerate}
+
+\end{document}

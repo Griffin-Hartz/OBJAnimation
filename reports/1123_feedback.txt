@@ -1,0 +1,5 @@
+I played around with the interface for a couple minutes and I think I was able to add frames, but I wasn't able to get the play button to work.
+
+I'm on board with dropping video exporting as a feature. Even image rendering (I assume by this you mean saving the view out to a file) seems like a less important feature. BVH and mesh editing are both important things to focus on.
+
+Let me know if there are things I can help with in this final stretch.

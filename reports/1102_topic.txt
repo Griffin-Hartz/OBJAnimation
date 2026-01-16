@@ -1,0 +1,6 @@
+Interactive 3D model manipulation and animation tool
+
+Features:
+- Keyframing various model properties (position, scale, rotation) for animations
+- Model viewer for interactively viewing and manipulating objects in a scene
+- Scene graphs for easier manipulation and modeling of groups of objects

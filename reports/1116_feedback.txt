@@ -1,0 +1,9 @@
+I had a good chat with Tucker and Rory in office hours today, so I'll just write some quick notes for posterity:
+
+User interface code here is necessary engineering work; try to make it as basic as possible and/or steal other peoples' code for this so you can get to the interesting stuff. 
+
+Writing your own OBJ loader that handles (only) our basic indexed triangle meshes may be easier than bending an existing library to your will. 
+
+You're a bit behind schedule, so I would de-prioritize slick UI components and usability in favor of getting graphicsy stuff implemented. Don't let the lack of UI stop you from starting on the algorithms - for example, I'd rather see nice spline interpolation of keyframes where the keyframes are manually specified with transformation matrices than an animation timeline that supports scrubbing and adding new keyframes but without working animations.
+
+Feel free to check in with me again if you need guidance on priorities.
